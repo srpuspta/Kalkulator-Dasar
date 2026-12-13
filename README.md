@@ -12,13 +12,6 @@ Kalkulator konsol sederhana yang dibuat dengan C++ untuk melatih logika pemrogra
 ## Konsep yang Dipakai
 
 `int`, `double`, `char`, `if-else`, `do-while`, `cin`, dan `cout`
-
-## Cara Menjalankan
-
-```bash
-g++ Kalkulator_Dasar.cpp -o kalkulator
-./kalkulator        # Linux / macOS
-kalkulator.exe      # Windows
 ```
 
 ## Contoh Output
@@ -38,6 +31,4 @@ Masukkan angka kedua   : 10
 Hasil: 20 + 10 = 30
 ```
 
-## Penulis
 
-**Sera Puspita Sari** | [GitHub](https://github.com/serapuspitasari)
